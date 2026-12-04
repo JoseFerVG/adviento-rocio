@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+@theme {
+  /* Handmade Winter Paper Palette */
+  --color-linen: #F6F1E7;
+  --color-linen-deep: #ECE4D4;
+  --color-paper: #FCF9F2;
+  --color-pine: #1E3A2F;
+  --color-pine-dark: #152A22;
+  --color-pine-soft: #2C5243;
+  --color-burgundy: #7D2330;
+  --color-burgundy-dark: #5F1923;
+  --color-gold: #B89352;
+  --color-gold-light: #D5B883;
+  --color-ink: #241E1A;
+  --color-ink-muted: #5F544B;
+  --color-ink-subtle: #8C7F73;
+
+  /* Editorial Typography */
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  /* Tactile Shadows */
+  --shadow-paper: 0 2px 10px -2px rgba(36, 30, 26, 0.08), 0 1px 3px rgba(36, 30, 26, 0.05);
+  --shadow-paper-lg: 0 14px 36px -10px rgba(36, 30, 26, 0.16), 0 4px 12px -2px rgba(36, 30, 26, 0.08);
+  --shadow-seal: 0 3px 8px rgba(125, 35, 48, 0.32), inset 0 1px 1px rgba(255, 255, 255, 0.28);
+}
+
+@layer base {
+  html {
+    background-color: var(--color-linen);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-tap-highlight-color: transparent;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    min-height: 100dvh;
+    background-color: var(--color-linen);
+    color: var(--color-ink);
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-serif);
+  }
+}
+
+/* Subtle handmade paper grain overlay */
+.paper-grain {
+  position: relative;
+}
+
+.paper-grain::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 40;
+  opacity: 0.045;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='paperNoise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23paperNoise)'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 200px 200px;
+}
+
+/* Local surface grain for cards, letters, and vouchers */
+.paper-texture {
+  background-color: var(--color-paper);
+  background-image:
+    radial-gradient(rgba(184, 147, 82, 0.06) 1px, transparent 0),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.55) 0%, rgba(246, 241, 231, 0.35) 100%);
+  background-size: 20px 20px, 100% 100%;
+}
+
+.paper-card {
+  background-color: var(--color-paper);
+  border: 1px solid rgba(184, 147, 82, 0.28);
+  box-shadow: var(--shadow-paper);
+}
+
+.wax-seal-surface {
+  background: radial-gradient(circle at 32% 28%, #9a3040 0%, #7d2330 60%, #5b1721 100%);
+  box-shadow: var(--shadow-seal);
+}
+
+/* Safe area helpers for mobile notches/home indicator */
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
