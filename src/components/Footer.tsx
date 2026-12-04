@@ -57,7 +57,7 @@ export function Footer({ config, previewMode, onTogglePreview }: FooterProps) {
             Hecho con cariño para {config.recipientName}
           </span>
           <span className="text-xs text-ink-subtle">
-            {config.senderName} — Diciembre {config.year}
+            {config.senderName}, diciembre {config.year}
           </span>
         </button>
 

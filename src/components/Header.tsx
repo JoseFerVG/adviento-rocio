@@ -53,7 +53,7 @@ export function Header({
             <div className="flex items-center gap-2 min-w-0">
               <Eye className="h-4 w-4 shrink-0 text-gold-light" aria-hidden="true" />
               <span className="truncate text-paper/95">
-                Modo vista previa activo — los 25 días están desbloqueados
+                Modo vista previa activo: los 25 días están desbloqueados
               </span>
             </div>
             <button

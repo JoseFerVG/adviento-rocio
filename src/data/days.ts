@@ -60,7 +60,7 @@ export const adventDays: DayContent[] = [
     teaser: 'Pequeñas manías tuyas que me hacen sonreír.',
     type: 'letter',
     message:
-      'A veces me quedo mirándote cuando estás concentrada en algo —buscando una canción, doblando una bufanda o contando una anécdota que te hace gracia antes siquiera de terminarla— y pienso en la suerte que tengo.\n\nMe encanta cómo cambias el ánimo de una habitación solo con entrar y soltar cualquier comentario tuyo. No hace falta que hagamos un plan enorme para que el día merezca la pena; me basta con ese rato tonto hablando de cualquier cosa.',
+      'A veces me quedo mirándote cuando estás concentrada en algo (buscando una canción, doblando una bufanda o contando una anécdota que te hace gracia antes siquiera de terminarla) y pienso en la suerte que tengo.\n\nMe encanta cómo cambias el ánimo de una habitación solo con entrar y soltar cualquier comentario tuyo. No hace falta que hagamos un plan enorme para que el día merezca la pena; me basta con ese rato tonto hablando de cualquier cosa.',
     photo: {
       src: '/photos/dia-04.jpg',
       caption: 'Aquí podrías estar riéndote de cualquier tontería nuestra.',
@@ -330,7 +330,7 @@ export const adventDays: DayContent[] = [
     teaser: 'Faltan tres días para Navidad y toca hacer balance.',
     type: 'letter',
     message:
-      'Cuando pienso en todo lo que ha pasado este año —lo bueno, lo caótico y lo que ni nos esperábamos— hay una constante que lo mejora todo: haberlo vivido a tu lado.\n\nGracias por estar en los días fáciles y, sobre todo, por quedarte y darme la mano en los que no lo fueron tanto.',
+      'Cuando pienso en todo lo que ha pasado este año, entre lo bueno, lo caótico y lo que ni nos esperábamos, hay una constante que lo mejora todo: haberlo vivido a tu lado.\n\nGracias por estar en los días fáciles y, sobre todo, por quedarte y darme la mano en los que no lo fueron tanto.',
     photo: {
       src: '/photos/dia-22.jpg',
       caption: 'Lo mejor de este año ha sido compartirlo contigo.',

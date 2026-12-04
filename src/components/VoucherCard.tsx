@@ -98,7 +98,7 @@ export function VoucherCard({
               <span>{voucher.badge}</span>
             </span>
             <span className="text-xs text-ink-subtle whitespace-nowrap">
-              Día {dayContent.day} — {formatSpanishAdventDate(dayContent.day)}
+              Día {dayContent.day}, {formatSpanishAdventDate(dayContent.day)}
             </span>
           </div>
 

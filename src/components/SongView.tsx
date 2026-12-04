@@ -35,7 +35,7 @@ export function SongView({ dayContent, senderName }: SongViewProps) {
       {/* Embedded Spotify Player */}
       <div className="overflow-hidden rounded-xl border border-gold/25 bg-linen-deep/50">
         <iframe
-          title={`${song.title} — ${song.artist} en Spotify`}
+          title={`${song.title}, de ${song.artist}, en Spotify`}
           src={spotifyEmbedUrl}
           width="100%"
           height="152"
@@ -74,7 +74,7 @@ export function SongView({ dayContent, senderName }: SongViewProps) {
         </a>
 
         <p className="text-right font-serif text-xl italic text-pine">
-          — {senderName}
+          {senderName}
         </p>
       </div>
     </div>
