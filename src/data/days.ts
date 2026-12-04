@@ -347,7 +347,7 @@ export const adventDays: DayContent[] = [
     voucher: {
       badge: 'Vale nº 8 · Cita',
       detail:
-        'Noche de cita completa: paseo viendo las luces (o por nuestro barrio) y cena donde tú elijas, invita la casa.',
+        'Noche de cita completa: paseo viendo las luces y cena donde tú elijas, invita la casa.',
       validity: 'Para estrenar antes o después de Año Nuevo',
       whatsappText:
         'Canjeo el último vale del calendario (día 23): nos vamos de cita a cenar y pasear ✨',
