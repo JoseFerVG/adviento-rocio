@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react';
-import { Lock, MailOpen, Music, Sparkles, Ticket } from 'lucide-react';
+import { Lock, MailOpen, Music, Ticket } from 'lucide-react';
 import { useReducedMotion } from 'motion/react';
 import type { DayContent, SurpriseType } from '../types/calendar';
 import { formatSpanishAdventDate } from '../utils/dates';
@@ -203,13 +203,27 @@ export function EnvelopeCard({
             <span
               className={`relative flex h-9 w-9 shrink-0 items-center justify-center rounded-full transition-transform duration-200 ease-[cubic-bezier(0.23,1,0.32,1)] group-hover:scale-105 ${
                 isChristmasDay
-                  ? 'bg-gold text-pine-dark shadow-[0_3px_10px_rgba(184,147,82,0.42)]'
-                  : 'wax-seal-surface text-paper'
+                  ? 'bg-gold text-pine-dark shadow-[0_3px_10px_rgba(184,147,82,0.42),inset_0_1px_1px_rgba(255,255,255,0.38)]'
+                  : 'wax-seal-surface text-paper/95'
               }`}
               aria-hidden="true"
             >
-              <span className="absolute inset-1 rounded-full border border-paper/25" />
-              <Sparkles className="h-3.5 w-3.5" />
+              <span
+                className={`absolute inset-[3px] rounded-full border ${
+                  isChristmasDay
+                    ? 'border-pine-dark/25 shadow-[inset_0_1px_1px_rgba(21,42,34,0.18)]'
+                    : 'border-paper/28 shadow-[inset_0_1px_1.5px_rgba(36,30,26,0.35)]'
+                }`}
+              />
+              <span
+                className={`relative font-serif text-[1.1rem] font-semibold italic leading-none pr-[1px] ${
+                  isChristmasDay
+                    ? '[text-shadow:0_1px_0_rgba(255,255,255,0.32)]'
+                    : '[text-shadow:0_1px_1.5px_rgba(36,30,26,0.5),0_-0.5px_0_rgba(255,255,255,0.2)]'
+                }`}
+              >
+                R
+              </span>
             </span>
           ) : (
             <span
