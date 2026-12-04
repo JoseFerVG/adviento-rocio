@@ -8,7 +8,7 @@ export const calendarConfig: CalendarConfig = {
   recipientName: 'Rocío',
 
   // Cambia "[Tu nombre]" por tu nombre o apodo (aparecerá en la firma y al pie)
-  senderName: '[Tu nombre]',
+  senderName: 'José Fernando',
 
   // Añade tu número de WhatsApp en formato internacional SIN "+" ni espacios.
   // Ejemplo para España: "34600000000"
