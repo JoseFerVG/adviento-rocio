@@ -17,7 +17,7 @@ Copia tus fotos en esta misma carpeta (`public/photos/`) con estos nombres exact
 | `dia-16.jpg` | 16 dic | Un día cualquiera que salió redondo |
 | `dia-19.jpg` | 19 dic | Volver a casa |
 | `dia-22.jpg` | 22 dic | Mirando atrás este año |
-| `dia-24.jpg` | 24 dic | Nochebuena contigo |
+| `dia-24.jpg` | 24 dic | Nochebuena pensando en ti |
 | `dia-25.jpg` | 25 dic | Feliz Navidad, Rocío |
 
 ## Consejos rápidos

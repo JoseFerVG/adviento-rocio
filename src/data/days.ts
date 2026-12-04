@@ -105,7 +105,7 @@ export const adventDays: DayContent[] = [
     teaser: 'Un recuerdo que sigue funcionando como refugio.',
     type: 'letter',
     message:
-      'Si me preguntas qué es lo que más valoro de nosotros, probablemente te diga que es la facilidad con la que convertimos un día normal y corriente en una risa que nos dura horas.\n\nMe gusta saber que, pase lo que pase en el trabajo o en la semana, al final del día tengo a alguien con quien bajar la guardia y reírme hasta que duela la cara.',
+      'Si me preguntas qué es lo que más valoro de nosotros, probablemente te diga que es la facilidad con la que convertimos un día normal y corriente en una risa que nos dura horas.\n\nMe gusta saber que, pase lo que pase en la universidad o en la semana, al final del día tengo a alguien con quien bajar la guardia y reírme hasta que duela la cara.',
     photo: {
       src: '/photos/dia-07.jpg',
       caption: 'Uno de esos ratos que repetiría exactamente igual.',
@@ -266,7 +266,7 @@ export const adventDays: DayContent[] = [
   {
     day: 18,
     title: 'Tarde de manta y chocolate',
-    teaser: 'Prohibido hablar de pendientes o trabajo.',
+    teaser: 'Prohibido hablar de clases, apuntes o pendientes.',
     type: 'voucher',
     message:
       'A una semana de Navidad, cuando todo el mundo va corriendo, nosotros paramos.',
@@ -355,14 +355,14 @@ export const adventDays: DayContent[] = [
   },
   {
     day: 24,
-    title: 'Nochebuena contigo',
-    teaser: 'La víspera más bonita del año.',
+    title: 'Nochebuena pensando en ti',
+    teaser: 'Dos ciudades distintas, pero el mismo brindis.',
     type: 'letter',
     message:
-      'Llegamos a Nochebuena. Entre cenas, familia, mensajes que se acumulan y el ruido de estas fechas, quería reservarte este rinconcito tranquilo solo para nosotros dos.\n\nOjalá esta noche te rías muchísimo, comas demasiado rico y sientas todo el cariño que te rodea. Y cuando termine el ajetreo y nos quedemos solos, solo quiero darte un abrazo largo y agradecerte un año más juntos.\n\nFeliz Nochebuena, Rocío.',
+      'Llegamos a Nochebuena. Aunque hoy nos toque pasar la noche cada uno con su familia y en ciudades distintas, entre cenas, sobremesas y mensajes que se acumulan quería reservarte este rinconcito tranquilo solo para nosotros dos.\n\nOjalá esta noche te rías muchísimo, comas demasiado rico y disfrutes a los tuyos al máximo. Yo voy a estar pensando en ti toda la noche, guardándote un abrazo enorme para en cuanto nos volvamos a ver.\n\nFeliz Nochebuena, Rocío.',
     photo: {
       src: '/photos/dia-24.jpg',
-      caption: 'Feliz Nochebuena. Brindo por nosotros.',
+      caption: 'Feliz Nochebuena. Brindo por ti desde aquí.',
       date: '24 de diciembre',
     },
   },
